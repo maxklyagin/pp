@@ -3,3 +3,4 @@ santimetrs = int(input("Введите расстоние в сантиметр�
 metrs = santimetrs // 100
 
 print(metrs)
+#ghbdrn
